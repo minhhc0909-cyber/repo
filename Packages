@@ -30,6 +30,22 @@ Description: 3-Module Rootless Device Spoofer (1.2.0 Stable Core), Prefs Sync, K
 Author: Minh
 Name: FarmSuite
 
+Package: com.farm.suite
+Version: 1.3.2
+Architecture: iphoneos-arm64
+Maintainer: Minh
+Installed-Size: 292
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
+Filename: ./debs/com.farm.suite_1.3.2_iphoneos-arm64.deb
+Size: 37240
+MD5sum: 55061513c782158fe2c53d53955ea8b6
+SHA1: ea1fb9943b1cd93e79b82454aa64a79314c43fcf
+SHA256: e565d5a39dbf572cbf46151058b538aa5b783f5280283e3d521c9b79c3c16dbf
+Section: System
+Description: 3-Module Rootless Device Spoofer, Prefs Sync, Keychain RRS & Wipe Daemon
+Author: Minh
+Name: FarmSuite
+
 Package: com.opa334.libsandy
 Version: 1.1.4
 Architecture: iphoneos-arm64
