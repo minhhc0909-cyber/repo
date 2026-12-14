@@ -1,14 +1,14 @@
 Package: com.farm.suite
-Version: 1.0.2
+Version: 1.0.6
 Architecture: iphoneos-arm64
 Maintainer: Minh
-Installed-Size: 280
+Installed-Size: 300
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
-Filename: ./debs/com.farm.suite_1.0.2_iphoneos-arm64.deb
-Size: 16860
-MD5sum: f3e3fdf34fd72d382a7a87687161e1d4
-SHA1: 3ee43aa21c2067dd471b074d6a8b4a8e614478a8
-SHA256: e5c63672dc37ecad73fae8342212adbaf455adb73ddcb7207c3aa2aca668be78
+Filename: ./debs/com.farm.suite_1.0.6_iphoneos-arm64.deb
+Size: 21328
+MD5sum: f53221c17da1a9c927e4022daeff4d7e
+SHA1: 56746a08241f832d6fd1bee524c02fbae702ce41
+SHA256: 57efc842aea23e22bb4f0992ae2a4e9f868431a0641e557c5aa2055b5fc4adab
 Section: System
 Description: 3-Module Rootless Device Spoofer, Prefs Sync & Wipe Daemon
 Author: Minh
