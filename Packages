@@ -1,3 +1,19 @@
+Package: com.farm.suite
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: Minh
+Installed-Size: 384
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
+Filename: ./debs/com.farm.suite_1.2.0_iphoneos-arm64.deb
+Size: 37736
+MD5sum: 03515f24b6fa806dc56a7bfc0966437b
+SHA1: bbbc934274012fa8b1ad98645d0ec15c552164d5
+SHA256: 334d3afd6f996f787b456916b50054cefeda8d58ea4336a6bc78efde6fba36eb
+Section: System
+Description: 3-Module Rootless Device Spoofer, Prefs Sync & Wipe Daemon
+Author: Minh
+Name: FarmSuite
+
 Package: com.opa334.libsandy
 Version: 1.1.4
 Architecture: iphoneos-arm64
