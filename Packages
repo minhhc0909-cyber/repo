@@ -1,0 +1,34 @@
+Package: com.farm.suite
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Minh
+Installed-Size: 280
+Depends: firmware (>= 15.0), ellekit, com.opa334.libsandy
+Filename: ./debs/com.farm.suite_1.0.0_iphoneos-arm64.deb
+Size: 16260
+MD5sum: a0553ed441370a338afd2fa83af2ecc1
+SHA1: 2d38139f0a32e4c9b2e12bb7f3a4ce72296b7e70
+SHA256: 32507686e7485cf7845872614542b79c810e5e16edb3992a19770607004642e5
+Section: System
+Description: 3-Module Rootless Device Spoofer, Prefs Sync & Wipe Daemon
+Author: Minh
+Name: FarmSuite
+
+Package: com.opa334.libsandy
+Version: 1.1.4
+Architecture: iphoneos-arm64
+Maintainer: opa334
+Installed-Size: 264
+Conflicts: ws.hbang.stopcrashingpls (<= 1.0.2)
+Filename: ./debs/com.opa334.libsandy_1.1.4_iphoneos-arm64.deb
+Size: 12292
+MD5sum: bee1ccf0704990b0f0a1ae1acc8fb92c
+SHA1: f68a597e3420c30b8bca2480c3bb732cad8e2608
+SHA256: 582cf388894e54dd2831b988377fef271d38f5befe56e6f14f071f1f5da99855
+Section: System
+Description: Securely extend the sandbox of system processes and user applications
+Tag: role::developer
+Author: opa334
+Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
+Name: libSandy
+
